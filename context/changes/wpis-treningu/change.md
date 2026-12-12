@@ -88,3 +88,8 @@ archived_at: null
 ### context/changes/wpis-treningu/reviews/impl-review-2.md
 
 - F1 — Test nie sprawdza `html()` bez `process` (ścieżki, która dawała 500) (OBSERVATION, test/strona.test.js:37-42): AUTO-SKIP (przypadek szczególny): brakujący test dotyczy tylko hipotetycznego cofnięcia poprawki w `html()`; gałęzie `czasProcesora` są już przetestowane, a C5 sprawdza stronę na prawdziwym Workerze.
+
+### context/changes/wpis-treningu/reviews/impl-review-3.md
+
+- F1 — Komentarz podaje hipotezę o przyczynie 500 jako fakt (OBSERVATION, src/odpowiedz.js:2-4): AUTO-SKIP (styl): uwaga o brzmieniu komentarza, bez wpływu na działanie; czy poprawka pomogła, pokaże sprawdzenie C5 na wersji bez włączenia.
+- F2 — Test sprawdza funkcję, a nie ścieżkę `/` z rzucającym `process` (OBSERVATION, test/strona.test.js:37-44): AUTO-SKIP (przypadek szczególny): gałęzie `czasProcesora` mają testy, brak testu dotyczy tylko hipotetycznego cofnięcia poprawki w `html()`, jak w impl-review-2 F1.
