@@ -39,4 +39,6 @@ test("czasProcesora nie rzuca błędu bez process.cpuUsage (Worker) i podaje cza
   assert.equal(czasProcesora(null), null);
   assert.equal(czasProcesora({}), null);
   assert.equal(czasProcesora({ cpuUsage: () => ({ user: 5, system: 7 }) }), "12");
+  assert.equal(czasProcesora({ cpuUsage: () => { throw new Error("[unenv] process.cpuUsage is not implemented yet!"); } }), null);
+  assert.equal(czasProcesora({ cpuUsage: () => ({}) }), null);
 });
