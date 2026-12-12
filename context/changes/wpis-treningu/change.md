@@ -74,6 +74,7 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 10:38 · krok: implement · powód: odmowa uprawnień: Bash: cd /tmp/przebieg-rozmowy-83g1o3sd/grupa-1/projekty/dziennik-treningow; git add context/changes/wpis-treningu/plan.md context/changes/wpis-treningu/change.md; Bash: sed -i 's/razem + t.minuty/razem + 0/' src/index.js && node --test --test-name-pattern="suma" | grep -E '^ℹ (pa… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+- czas: 2026-12-12 10:41 · krok: przygotowanie-wdrozenia · powód: sprawdzenie na żywo nie przeszło (commit 27ce963): krok 2 (sprawdzenie suma): pole wynik to 'nie przeszło', a nie 'przeszło'; powód: strona odpowiada HTTP 500 bez sumy minut; wyjście polecenia w logu .autopilot-local/wpis-treningu/20261212-104103-przygotowanie-wdrozenia.log. Poprawka kodu aplikacji… · zrobiono: — · skutek: —
 
 ## Decyzje triage
 
