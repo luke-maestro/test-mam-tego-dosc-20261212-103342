@@ -33,3 +33,10 @@ test("punkt zdrowia odpowiada ok", async () => {
   assert.equal(odpowiedz.status, 200);
   assert.equal(await odpowiedz.text(), "ok");
 });
+
+test("czasProcesora nie rzuca błędu bez process.cpuUsage (Worker) i podaje czas, gdy jest", async () => {
+  const { czasProcesora } = await import("../src/odpowiedz.js");
+  assert.equal(czasProcesora(null), null);
+  assert.equal(czasProcesora({}), null);
+  assert.equal(czasProcesora({ cpuUsage: () => ({ user: 5, system: 7 }) }), "12");
+});
