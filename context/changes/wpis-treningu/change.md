@@ -1,7 +1,7 @@
 ---
 change_id: wpis-treningu
 title: Strona pokazuje pod listą treningów sumę minut wszystkich treningów
-status: implemented
+status: impl_reviewed
 created: 2026-12-12
 updated: 2026-12-12
 archived_at: null
@@ -74,3 +74,11 @@ archived_at: null
 ## Zatrzymania autopilota
 
 - czas: 2026-12-12 10:38 · krok: implement · powód: odmowa uprawnień: Bash: cd /tmp/przebieg-rozmowy-83g1o3sd/grupa-1/projekty/dziennik-treningow; git add context/changes/wpis-treningu/plan.md context/changes/wpis-treningu/change.md; Bash: sed -i 's/razem + t.minuty/razem + 0/' src/index.js && node --test --test-name-pattern="suma" | grep -E '^ℹ (pa… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
+
+## Decyzje triage
+
+### context/changes/wpis-treningu/reviews/impl-review.md
+
+- F1 — `process.cpuUsage()` w `html()` może rzucić wyjątek na prawdziwym Workerze (WARNING, src/odpowiedz.js:3): AUTO-FIX (normalne używanie): opcja A, bez zmiany kodu; poprawkę zrobi kawałek, gdy C5 pokaże błąd na wersji bez włączenia.
+- F2 — Nagłówek `x-czas-procesora` nie ma testu (OBSERVATION, test/strona.test.js): AUTO-SKIP (przypadek szczególny): test byłby dziś spekulacją przed wynikiem C5.
+- F3 — Starter nie zamyka serwera, gdy zapis wyniku się nie uda (OBSERVATION, narzedzia/na_zywo_suma.js:30-34): AUTO-SKIP (przypadek szczególny): błąd wywołania startera poza scenariuszem Ani, zgodny ze wzorem.
