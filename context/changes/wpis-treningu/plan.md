@@ -86,4 +86,4 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 2.1 Starter suma i linia w CLAUDE.md
+- [x] 2.1 Starter suma i linia w CLAUDE.md — f00a9fc
