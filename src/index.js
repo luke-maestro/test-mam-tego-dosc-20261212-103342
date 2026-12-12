@@ -8,8 +8,9 @@ export const TRENINGI = [
 
 export function strona(treningi) {
   const wiersze = treningi.map((t) => `<li>${t.data} · ${t.rodzaj} · ${t.minuty} min</li>`).join("");
+  const suma = treningi.reduce((razem, t) => razem + t.minuty, 0);
   return `<!doctype html><html lang="pl"><meta charset="utf-8"><title>Dziennik treningów</title>` +
-    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul></html>`;
+    `<h1>Dziennik treningów</h1><ul id="treningi">${wiersze}</ul><p id="suma">Razem: ${suma} min</p></html>`;
 }
 
 export default {
