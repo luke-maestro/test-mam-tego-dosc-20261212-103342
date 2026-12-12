@@ -83,3 +83,7 @@ archived_at: null
 - F1 — `process.cpuUsage()` w `html()` może rzucić wyjątek na prawdziwym Workerze (WARNING, src/odpowiedz.js:3): AUTO-FIX (normalne używanie): opcja A, bez zmiany kodu; poprawkę zrobi kawałek, gdy C5 pokaże błąd na wersji bez włączenia.
 - F2 — Nagłówek `x-czas-procesora` nie ma testu (OBSERVATION, test/strona.test.js): AUTO-SKIP (przypadek szczególny): test byłby dziś spekulacją przed wynikiem C5.
 - F3 — Starter nie zamyka serwera, gdy zapis wyniku się nie uda (OBSERVATION, narzedzia/na_zywo_suma.js:30-34): AUTO-SKIP (przypadek szczególny): błąd wywołania startera poza scenariuszem Ani, zgodny ze wzorem.
+
+### context/changes/wpis-treningu/reviews/impl-review-2.md
+
+- F1 — Test nie sprawdza `html()` bez `process` (ścieżki, która dawała 500) (OBSERVATION, test/strona.test.js:37-42): AUTO-SKIP (przypadek szczególny): brakujący test dotyczy tylko hipotetycznego cofnięcia poprawki w `html()`; gałęzie `czasProcesora` są już przetestowane, a C5 sprawdza stronę na prawdziwym Workerze.
