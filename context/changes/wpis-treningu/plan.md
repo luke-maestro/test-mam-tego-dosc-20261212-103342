@@ -80,10 +80,10 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Suma w stronie i testy
+- [x] 1.1 Suma w stronie i testy — 623d210
 
 ### Phase 2: Sprawdzenie na żywo `suma`
 
 #### Automated
 
-- [ ] 2.1 Starter suma i linia w CLAUDE.md
+- [x] 2.1 Starter suma i linia w CLAUDE.md
