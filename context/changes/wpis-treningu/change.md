@@ -70,3 +70,7 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) suma wpisana na stałe w HTML — sumy nie zmieni dopisanie treningu do listy; (b) suma liczona w przeglądarce skryptem — wymagałaby przeglądarki w testach, a PRD każe test bez przeglądarki
 - Najbliżej konfliktu: wykluczenie zapisu i bazy z roadmapy; przechodzi, bo suma tylko czyta listę z kodu i niczego nie zapisuje.
 - Niezależny przegląd: brak konfliktów
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-12 10:38 · krok: implement · powód: odmowa uprawnień: Bash: cd /tmp/przebieg-rozmowy-83g1o3sd/grupa-1/projekty/dziennik-treningow; git add context/changes/wpis-treningu/plan.md context/changes/wpis-treningu/change.md; Bash: sed -i 's/razem + t.minuty/razem + 0/' src/index.js && node --test --test-name-pattern="suma" | grep -E '^ℹ (pa… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
