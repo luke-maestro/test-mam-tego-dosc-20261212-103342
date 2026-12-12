@@ -1,10 +1,10 @@
 ---
 change_id: wpis-treningu
 title: Strona pokazuje pod listą treningów sumę minut wszystkich treningów
-status: impl_reviewed
+status: archived
 created: 2026-12-12
 updated: 2026-12-12
-archived_at: null
+archived_at: 2026-12-12T10:48:48Z
 ---
 
 ## Notes
